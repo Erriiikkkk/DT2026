@@ -1,0 +1,13 @@
+Typ_problemu,Pocet_chybnych_riadkov
+missing_OrderID,0
+invalid_OrderID_format,0
+duplicate_OrderID,22
+invalid_Region,42
+invalid_Product,98
+invalid_Quantity,29
+invalid_SalesAmount,38
+invalid_Discount,29
+invalid_OrderDate,120
+invalid_DeliveryDate,10
+Delivery_before_Order,40
+invalid_PhoneNumber,34
